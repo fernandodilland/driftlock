@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: driftlock
+abstract: "Keeps two audio devices together when their clocks do not run the same: gives the exact ratio for a resampler such as rubato"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/driftlock
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"

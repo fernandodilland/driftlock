@@ -1,0 +1,7 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 397b4f58e8fc95e71881b72176b486484c66fa977a46b053d89b63529d6f54c8 # shrinks to blocks = [(0, 689182, 0, 0), (0, 1247936, 0, 0), (0, 2932711, 0, 0), (0, 998025, 0, 0), (0, 2904075, 0, 0), (1, 0, 0, 0), (1, 0, 2, 0), (1, 0, 0, 0), (0, 226586, 2, 0), (0, 0, 4026, 0), (0, 0, 1074, 0), (0, 0, 2654, 0), (0, 0, 3452, 0), (0, 0, 1270, 3342), (0, 1474, 878, 0), (2, 2415500, 2, 0), (1, 0, 872, 0), (0, 0, 1728, 0), (0, 0, 3146, 0), (0, 9650, 2946, 0), (0, 0, 2138, 0), (0, 0, 470, 0), (0, 14508, 882, 0), (2, 1449900, 2812, 0), (0, 14507, 3926, 0), (0, 0, 4798, 2309), (0, 0, 1530, 0), (2, 314400, 1755, 0), (0, 0, 4430, 0), (0, 3144, 264, 0), (0, 0, 438, 0), (0, 0, 0, 0)]
